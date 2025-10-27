@@ -1,7 +1,16 @@
 # ReadCycle
 
 
-ReadCycle is a community book-sharing app to browse, reserve, and contribute books, with simple admin tool for local libraries 
+ReadCycle is a community book-sharing app to browse, reserve, and contribute books, with simple admin tool for local libraries
+
+## Project Structure & Architecture
+
+The project follows a **clean, feature-based architecture** that separates concerns into distinct layers, making the codebase scalable and maintainable.
+This structure ensures that each layer has a single responsibility:
+- **Core** handles cross-cutting concerns (auth, HTTP, models).  
+- **Features** contain isolated modules for domain logic.  
+- **Infrastructure** manages API communication and repositories.  
+- **Shared** provides reusable UI and helper utilities.
 
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.7.
