@@ -1,0 +1,24 @@
+<section class="list">
+  <div class="controls">
+    <label>Filter:</label>
+    <button [class.active]="filter() === 'all'" (click)="setFilter('all')">All</button>
+    <button [class.active]="filter() === 'available'" (click)="setFilter('available')">Available</button>
+    <button [class.active]="filter() === 'reserved'" (click)="setFilter('reserved')">Reserved</button>
+  </div>
+
+  <div class="grid">
+    @for (b of filtered(); track b.id) {
+      <a class="card" [routerLink]="['/book', b.id]">
+        <img class="cover" [src]="b.coverUrl || 'https://via.placeholder.com/300x420?text=Book'" [alt]="b.title" />
+        <div class="meta">
+          <h3 class="title">{{ b.title }}</h3>
+          <p class="author">{{ b.author }}</p>
+          <p class="status" [class.reserved]="b.reserved">
+            {{ b.reserved ? ('Reserved until: ' + formatDate(b.reservedUntil)) : 'Available' }}
+          </p>
+        </div>
+      </a>
+    }
+  </div>
+</section>
+

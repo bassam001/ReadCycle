@@ -1,0 +1,4 @@
+.footer { margin-top: 2rem; background: linear-gradient(90deg, #8b5cf6, #d946ef, #f59e0b); color:#fff; }
+.content { max-width: 1200px; margin: 0 auto; padding: .75rem 1rem; display:flex; align-items:center; gap:.5rem; justify-content:center; }
+.sep { opacity:.8; }
+

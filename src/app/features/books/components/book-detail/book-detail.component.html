@@ -1,0 +1,23 @@
+@if (book(); as b) {
+  <section class="detail">
+    <div class="media">
+      <img [src]="b.coverUrl || 'https://via.placeholder.com/480x640?text=Book'" [alt]="b.title" />
+    </div>
+    <div class="info">
+      <h2 class="title">{{ b.title }}</h2>
+      <p class="author">{{ b.author }}</p>
+      <p class="desc">{{ b.description }}</p>
+      <div class="status" [class.reserved]="b.reserved">
+        <span>{{ b.reserved ? ('Reserved until ' + formatDate(b.reservedUntil)) : 'Available for reservation' }}</span>
+        @if (b.reserved && b.reservationInfo) { <small class="res-by">By: {{ b.reservationInfo.name }}</small> }
+      </div>
+      <div class="actions">
+        <button class="btn" (click)="goBack()">Back</button>
+        @if (!b.reserved) { <button class="btn primary" (click)="reserve()">Reserve this book</button> } @else { <button class="btn warn" (click)="cancel()">Cancel reservation</button> }
+      </div>
+    </div>
+  </section>
+} @else {
+  <p style="padding:1rem">Book not found.</p>
+}
+

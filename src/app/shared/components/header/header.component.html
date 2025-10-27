@@ -1,0 +1,23 @@
+<header class="header">
+  <div class="brand">
+    <a routerLink="/" class="title">ReadCycle</a>
+  </div>
+  <nav class="nav">
+    <a routerLink="/" class="home-link">Home</a>
+    <a *ngIf="isLoggedIn()" routerLink="/admin/add" class="add-btn">Add Book</a>
+    <div class="auth">
+      <ng-container *ngIf="!isLoggedIn(); else logged">
+        <button class="admin-toggle" (click)="showLogin.set(!showLogin())">Admin Login</button>
+        <form *ngIf="showLogin()" (ngSubmit)="login()" class="login-form">
+          <input type="email" [(ngModel)]="email" name="email" placeholder="Email" required />
+          <input type="password" [(ngModel)]="password" name="password" placeholder="Password" required />
+          <button type="submit" class="add-btn">Sign in</button>
+        </form>
+      </ng-container>
+      <ng-template #logged>
+        <span class="user">{{ user()?.name }}</span>
+        <button class="admin-toggle" (click)="logout()">Logout</button>
+      </ng-template>
+    </div>
+  </nav>
+</header>

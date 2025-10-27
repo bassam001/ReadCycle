@@ -1,0 +1,12 @@
+.header { display:flex; align-items:center; justify-content:space-between; padding:.75rem 1rem; border-bottom:1px solid #eee; background: linear-gradient(90deg, #0ea5e9, #6366f1, #8b5cf6); color:#fff; position:sticky; top:0; z-index:10; }
+.brand .title { text-decoration:none; color:#222; font-weight:700; font-size:1.25rem; }
+.brand .title { color:#fff; }
+.nav { display:flex; align-items:center; gap:.75rem; }
+.add-btn, .admin-toggle, .home-link { padding:.5rem .75rem; border-radius:6px; border:1px solid rgba(255,255,255,.3); background: rgba(255,255,255,.15); color:#fff; cursor:pointer; text-decoration:none; backdrop-filter: blur(4px); }
+.add-btn { background:#10b981; border-color:#10b981; color:#fff; }
+.add-btn:hover { opacity:.9; }
+.admin-toggle:hover { background: rgba(255,255,255,.25); }
+.auth { display:flex; align-items:center; gap:.5rem; }
+.login-form { display:flex; align-items:center; gap:.5rem; }
+.login-form input { padding:.4rem .5rem; border-radius:6px; border:1px solid rgba(255,255,255,.35); background: rgba(255,255,255,.15); color:#fff; }
+.user { font-weight:600; }

@@ -1,0 +1,25 @@
+<section class="add-book">
+  <h2>Add a new book</h2>
+  <form (ngSubmit)="submit()">
+    <div class="row">
+      <label>Title</label>
+      <input type="text" [(ngModel)]="title" name="title" required />
+    </div>
+    <div class="row">
+      <label>Author</label>
+      <input type="text" [(ngModel)]="author" name="author" required />
+    </div>
+    <div class="row">
+      <label>Description</label>
+      <textarea [(ngModel)]="description" name="description" rows="4"></textarea>
+    </div>
+    <div class="row">
+      <label>Cover image URL</label>
+      <input type="url" [(ngModel)]="coverUrl" name="coverUrl" placeholder="https://..." />
+    </div>
+    <div class="actions">
+      <button class="btn primary" type="submit" [disabled]="!title || !author">Add</button>
+    </div>
+  </form>
+</section>
+

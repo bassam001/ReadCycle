@@ -1,0 +1,8 @@
+.reserve { max-width: 640px; padding: 1rem; }
+.row { display: grid; gap: 0.35rem; margin-bottom: 0.75rem; }
+label { color: #374151; }
+input { padding: 0.5rem; border-radius: 6px; border: 1px solid #ddd; }
+.actions { margin-top: 1rem; }
+.btn { padding: 0.5rem 0.75rem; border-radius: 6px; border: 1px solid #ddd; background: #fff; cursor: pointer; }
+.btn.primary { background:#2563eb; color: #fff; border-color: #2563eb; }
+
