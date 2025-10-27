@@ -1,5 +1,9 @@
 # ReadCycle
 
+
+ReadCycle is a community book-sharing app to browse, reserve, and contribute books, with simple admin tool for local libraries 
+
+
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.7.
 
 ## Development server
